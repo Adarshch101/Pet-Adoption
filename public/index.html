@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Log In</title>
+    <!-- <link rel="icon" href="/img/icons8-dog-walking-48.png" type="png"> -->
+    <link rel="stylesheet" href="form1_style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav_container">
+            <div class="logo">
+                <img src="/img/logo12.jpg" alt="Get a Friend">
+                <a href="#">Get a Friend</a>
+            </div>
+            <ul class="navitems">
+                <li class="nav_items_a"><a href="#navbar">Home</a></li>
+                <li class="nav_items_a"><a href="#">Adopt</a></li>
+                <li class="nav_items_a"><a href="#content">Category</a></li>
+                <li class="nav_items_a"><a href="#">About Us</a></li>
+            </ul>
+            <div class="contact nav_items_a">
+                <a href="sing_up.html">Sign up</a>
+                <a href="index.html">Login</a>
+            </div>
+        </div>
+    </nav>
+    <main id="form">
+        <div class="content">
+            <form id="loginForm">
+                <div class="form_items">
+                    <div class="content">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="content">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+                    <div class="button center">
+                        <button class="btn" type="submit">Submit</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="sign_up">
+            <p>Don't have an account?</p>
+            <a href="sing_up.html">Sign up</a>
+        </div>
+    </main>
+    <footer id="footer">
+        <div id="footer_items">
+            <div class="footer_content">
+                <h3 class="span1">Get a friend</h3>
+                <ul>
+                    <li>Support</li>
+                    <li>About us</li>
+                    <li>Buy membership</li>
+                    <li>Customer Review</li>
+                    <li>Report animal abuse</li>
+                </ul>
+            </div>
+            <!-- More footer content -->
+        </div>
+        <div class="bottom">
+            Copyright&copy; www.Getafriend.com All Rights Reserved!
+        </div>
+    </footer>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', async function (event) {
+            event.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            try {
+                const response = await fetch('http://localhost:5000/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ email, password })
+                });
+
+                const result = await response.json();
+                if (response.ok) {
+                    // alert(result.message);
+                    window.location.href = 'home.html'; // Redirect on successful login
+                } else {
+                    alert(result.message);
+                }
+            } catch (error) {
+                alert('An error occurred. Please try again.');
+            }
+        });
+    </script>
+</body>
+</html>

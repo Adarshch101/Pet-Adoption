@@ -1,0 +1,193 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    left: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(img/form/form_back\ \(8\).jpg);
+    background-repeat: no-repeat;
+}
+
+.nav_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background: linear-gradient(106.5deg, rgba(255, 215, 185, 0.91) 23%, rgba(223, 159, 247, 0.8) 93%);
+}
+
+.navitems {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    position: relative;
+}
+
+.nav_items_a {
+    margin: 10px;
+    font-size: 1.7rem;
+}
+
+.nav_items_a a {
+    padding: 0px;
+    color: rgb(10, 10, 10);
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    place-content: start;
+}
+
+.logo a {
+    text-decoration: none;
+    font-size: 1.7rem;
+    margin-left: 10px;
+    color: rgb(5, 4, 4);
+}
+
+.logo img {
+    border-radius: 40px;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact a {
+    text-decoration: none;
+    font-size: 1.7rem;
+    margin: 10px;
+    color: black;
+}
+
+#form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 470px;
+    margin-left: 20px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    position: relative;
+    font-size: 1.5rem;
+    transition: opacity 0.3s, box-shadow 0.3s, border-radius 0.3s, background-color 8s;
+}
+
+.content input {
+    padding: 3px;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+.content::before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(100, 197, 167, 0.156);
+    z-index: -1;
+    border-radius: 20px;
+}
+
+.content:hover {
+    opacity: 0.8;
+    border-radius: 20px;
+    animation: backg 6s infinite linear;
+}
+
+@keyframes backg {
+    0%,
+    100% {
+        background-color: rgba(220, 93, 93, 0.479);
+    }
+
+    25% {
+        background-color: rgba(205, 79, 199, 0.506);
+    }
+
+    50% {
+        background-color: rgba(161, 105, 213, 0.489);
+    }
+
+    75% {
+        background-color: rgba(166, 81, 81, 0.485);
+    }
+}
+
+.form_items {
+    margin: 10px;
+    padding: 20px;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#footer {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5rem;
+    background-color: rgba(34, 35, 46, 0.558);
+    color: white;
+    margin-top: 47px;
+}
+
+#footer_items {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+    justify-self: center;
+    align-self: self-start;
+    margin: 10px;
+}
+
+.footer_content ul li {
+    list-style: none;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    margin: 6px;
+    padding: 5px;
+    border: 2px solid rgb(131, 131, 131);
+    border-radius: 10px;
+    background-color: rgba(141, 111, 76, 0);
+    font-size: 1.5rem;
+}
+
+.btn:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: rgb(74, 74, 255);
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

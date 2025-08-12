@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <!-- <link rel="icon" href="/img/icons8-dog-walking-48.png" type="png"> -->
+
+    <link rel="stylesheet" href="sign_up.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav_container">
+            <div class="logo">
+                <img src="/img/logo12.jpg" alt="Get a Friend">
+                <a href="#">Get a Friend</a>
+            </div>
+            <ul class="navitems">
+                <li class="nav_items_a"><a href="#navbar">Home</a></li>
+                <li class="nav_items_a"><a href="#">Adopt</a></li>
+                <li class="nav_items_a"><a href="#content">Category</a></li>
+                <li class="nav_items_a"><a href="#">About Us</a></li>
+            </ul>
+            <div class="contact nav_items_a">
+                <a href="index.html">Login</a>
+            </div>
+        </div>
+    </nav>
+    <main id="form">
+        <div class="content">
+            <form id="signUpForm">
+                <div class="form_items">
+                    <div class="content">
+                        <label for="fName">First Name:</label>
+                        <input type="text" id="fName" placeholder="Enter your first name" required>
+                    </div>
+                    <div class="content">
+                        <label for="lName">Last Name:</label>
+                        <input type="text" id="lName" placeholder="Enter your last name" required>
+                    </div>
+                    <div class="content">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="content">
+                        <label for="Phone">Phone Number:</label>
+                        <input type="number" id="Phone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="content">
+                        <label for="city">City:</label>
+                        <select id="city" required>
+                            <option value="select" selected>Select</option>
+                            <option value="delhi">Delhi</option>
+                            <option value="kanpur">Kanpur</option>
+                            <option value="Lucknow">Lucknow</option>
+                            <option value="Banglore">Banglore</option>
+                            <option value="Jabalpur">Jabalpur</option>
+                            <option value="Agra">Agra</option>
+                            <option value="Mathura">Mathura</option>
+                            <option value="Ujjain">Ujjain</option>
+                            <option value="Banaras">Banaras</option>
+                            <option value="Ayodhya">Ayodhya</option>
+                            <option value="Prayagraj">Prayagraj</option>
+                            <option value="Katra">Katra</option>
+                            <option value="Katni">Katni</option>
+                            <option value="Maihar">Maihar</option>
+                            <option value="Vrindavan">Vrindavan</option>
+                            <option value="Nasik">Nasik</option>
+                            <option value="Sri Nagar">Sri Nagar</option>
+                            <option value="Bahraich">Bahraich</option>
+                            <option value="Noida">Noida</option>
+                            <option value="Kannauj">Kannauj</option>
+                            <option value="Veraval">Veraval</option>
+                            <!-- Other cities... -->
+                        </select>
+                    </div>
+                    <div class="content">
+                        <label for="Pass">Password:</label>
+                        <input type="password" id="Pass" placeholder="Create a password" required>
+                    </div>
+                    <div class="content">
+                        <label for="Pass1">Confirm Password:</label>
+                        <input type="password" id="Pass1" placeholder="Confirm your password" required>
+                    </div>
+                    <div class="content">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I accept all the terms and conditions</label>
+                    </div>
+                    <div class="button center">
+                        <button class="btn" type="submit">Sign Up</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer id="footer">
+        <div id="footer_items">
+            <div class="footer_content">
+                <h3 class="span1">Get a friend</h3>
+                <ul>
+                    <li>Support</li>
+                    <!-- More footer content -->
+                </ul>
+            </div>
+        </div>
+        <div class="bottom">
+            Copyright&copy; www.Getafriend.com All Rights Reserved!
+        </div>
+    </footer>
+    <script>
+        document.getElementById('signUpForm').addEventListener('submit', async function (event) {
+            event.preventDefault();
+
+            const fName = document.getElementById('fName').value;
+            const lName = document.getElementById('lName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('Phone').value;
+            const city = document.getElementById('city').value;
+            const password = document.getElementById('Pass').value;
+            const passwordConfirm = document.getElementById('Pass1').value;
+
+            if (password !== passwordConfirm) {
+                alert('Passwords do not match.');
+                return;
+            }
+
+            try {
+                const response = await fetch('http://localhost:5000/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ fName, lName, email, phone, city, password })
+                });
+
+                const result = await response.json();
+                if (response.ok) {
+                    // alert(result.message);
+                    window.location.href = 'index.html'; // Redirect after successful signup
+                } else {
+                    alert(result.message);
+                }
+            } catch (error) {
+                alert('An error occurred. Please try again.');
+            }
+        });
+    </script>
+</body>
+</html>

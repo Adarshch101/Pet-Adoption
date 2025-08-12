@@ -1,0 +1,203 @@
+1 //DOGS
+
+Labrador Retriever: Friendly, outgoing, and high-spirited companions.
+
+German Shepherd: Loyal, courageous, and confident, often used in police and military roles.
+
+Golden Retriever: Intelligent, friendly, and devoted, great with families and kids.
+
+Bulldog: Gentle and courageous, known for their distinctive wrinkled faces.
+
+Beagle: Curious and merry, with a strong sense of smell and tracking instincts.
+
+Poodle: Highly intelligent and trainable, comes in Standard, Miniature, and Toy sizes.
+
+Rottweiler: Confident and protective, excellent guard dogs.
+
+Dachshund: Lively and playful, known for their long bodies and short legs.
+
+Siberian Husky: Energetic and friendly, with striking blue or multi-colored eyes.
+
+Shih Tzu: Affectionate and outgoing, with a beautiful, long coat.
+
+
+2 //CATS
+
+
+
+Persian: Known for their long, luxurious fur and flat faces.
+
+Maine Coon: Large, friendly cats with tufted ears and a bushy tail.
+
+Siamese: Sleek, elegant cats with striking blue eyes and a distinctive color pattern.
+
+Ragdoll: Gentle giants that go limp when you pick them up, with blue eyes and semi-long fur.
+
+Bengal: Sleek, spotted cats with a wild appearance and a playful nature.
+
+Sphynx: Hairless cats with wrinkled skin and large ears, known for their affectionate nature.
+
+British Shorthair: Stocky cats with dense, plush fur and a calm demeanor.
+
+Abyssinian: Active and playful cats with a short, ticked coat.
+
+Scottish Fold: Recognized for their unique folded ears and round faces.
+
+Siberian
+
+
+
+3 // BIRDS
+
+
+Lovebirds: Small, colorful, and very social birds that form strong bonds with their owners.
+
+Cockatiels: Friendly and affectionate, known for their distinctive crests and ability to mimic sounds.
+
+Parakeets (Budgerigars): Small, lively, and easy to care for, they are great for beginners.
+
+African Grey Parrots: Highly intelligent and known for their exceptional talking abilities.
+
+Macaws: Large, vibrant birds that are very social and require a lot of attention.
+
+Canaries: Known for their beautiful singing, they are relatively low-maintenance.
+
+Finches: Small, active birds that are great for aviaries and enjoy flying.
+
+Cockatoos: Affectionate and social birds that bond strongly with their owners.
+
+Amazon Parrots: Intelligent and vocal, they can be great talkers and performers.
+
+Conures
+
+
+
+4 //HORSES
+
+
+Arabian: Known for their endurance and distinctive head shape.
+
+Thoroughbred: Renowned for their speed, commonly used in racing.
+
+Quarter Horse: Versatile and known for their speed in short distances.
+
+Appaloosa: Recognizable by their spotted coat patterns.
+
+Clydesdale: Large, strong horses often used for heavy work and parades.
+
+Mustang: Wild horses of North America, known for their resilience.
+
+Friesian: Elegant black horses with flowing manes and tails.
+
+Paint Horse: Known for their colorful coat patterns.
+
+Shetland Pony: Small but sturdy, great for children.
+
+Shire
+
+
+
+
+5 //Small Animals
+
+
+Rabbits
+Netherland Dwarf: Small, friendly, and easy to handle.
+
+Holland Lop: Known for their floppy ears and gentle nature.
+
+Mini Rex: Soft, velvety fur and a calm demeanor.
+
+Lionhead: Distinctive mane of fur around their heads.
+
+Guinea Pigs
+American: Short, smooth coat and friendly personality.
+
+Abyssinian: Distinctive rosettes in their fur and playful nature.
+
+Peruvian: Long, flowing coat and a curious personality.
+
+Teddy: Short, dense fur and a cuddly demeanor.
+
+Hamsters
+Syrian: Large and easy to handle, good for beginners.
+
+Dwarf Campbell Russian: Small, active, and social.
+
+Roborovski: Tiny, fast, and entertaining to watch.
+
+Winter White: Small and changes coat color in winter.
+
+Ferrets
+Standard: Playful, curious, and social.
+
+Angora: Long fur and a friendly nature.
+
+Panda: Unique black and white coat pattern.
+
+Rats
+Dumbo: Large, rounded ears and gentle disposition.
+
+Rex: Curly fur and whiskers, friendly and social.
+
+Standard: Smooth coat and highly intelligent.
+
+6 //Reptiles
+
+Snakes
+Corn Snake: Great for beginners, docile and easy to care for.
+
+Ball Python: Known for their calm nature and manageable size.
+
+King Snake: Hardy and vibrant, with a variety of color patterns.
+
+Boa Constrictor: Larger snake with a calm demeanor, needs more space.
+
+Lizards
+Bearded Dragon: Friendly and interactive, great for beginners.
+
+Leopard Gecko: Small, hardy, and easy to handle.
+
+Crested Gecko: Known for their unique appearance and climbing abilities.
+
+Iguana: Larger lizard that requires significant space and care.
+
+Turtles and Tortoises
+Red-Eared Slider: Common aquatic turtle, needs both water and land.
+
+Russian Tortoise: Small and hardy, great for outdoor enclosures.
+
+Box Turtle: Terrestrial turtle with a hinged shell for protection.
+
+Sulcata Tortoise: Large and long-lived, requires significant space.
+
+Other Reptiles
+Chameleon: Known for their color-changing abilities and unique appearance.
+
+Monitor Lizard: Larger and more advanced care, requires experienced handlers.
+
+Garter Snake: Small, active, and easy to care for, often found in the wild.
+
+
+7 // exotic 
+
+
+Sugar Gliders: Small marsupials that glide through the air and are very social.
+
+Bush Babies: Also known as night monkeys, these primates are nocturnal and very active.
+
+Spotted Genets: Cat-like creatures with a wild appearance, native to Africa.
+
+Marmoset Monkeys: Small monkeys known for their intelligence and scent-marking behavior.
+
+Axolotls: Amphibians with a unique appearance, often referred to as "walking fish."
+
+Octopuses: Highly intelligent sea creatures that require a specialized aquarium setup.
+
+Fennec Foxes: Small foxes with large ears, known for their playful nature.
+
+Raccoons: Cute and curious, but they require a lot of care and attention.
+
+Owls: Birds of prey that can be kept legally in some states with the right permits.
+
+Bats: Fruit bats are the most commonly kept pet bats, but they require specific care.
